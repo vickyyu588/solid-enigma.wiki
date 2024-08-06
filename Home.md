@@ -1,3 +1,8 @@
+# Table of Contents
+1. [My Topic Title](#Head-1)
+2. [My topic subtitle](#head-2)
+2. [My topic subtitle](#head-3)
+
 # WeChat for Android User Manual
 
 ![](https://github.com/vickyyu588/solid-enigma/blob/main/wiki-images/wechat.png)
