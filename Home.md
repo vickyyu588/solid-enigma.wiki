@@ -1,6 +1,6 @@
-# Gmail APP User Manual
+# WeChat for Android User Manual
 
-![](https://github.com/vickyyu588/solid-enigma/blob/main/wiki-images/newgmaillogo.jpg)
+
 
 # Head 1
 
