@@ -1,4 +1,7 @@
-Welcome to the solid-enigma wiki!
+# Gmail APP User Manual
+
+![](https://github.com/vickyyu588/solid-enigma/blob/main/wiki-images/newgmaillogo.jpg)
+
 # Head 1
 
 | col1 | col2| col3 |
@@ -15,4 +18,6 @@ Tables in the wiki:
 ## Head 2
 
 ### Head 3
+
+[vickyyu588@gmail.com](mailto:vickyyu588@gmail.com)
 
