@@ -1,6 +1,6 @@
 # WeChat for Android User Manual
 
-
+![](https://github.com/vickyyu588/solid-enigma/blob/main/wiki-images/wechat.png)
 
 # Head 1
 
