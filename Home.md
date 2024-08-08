@@ -3,7 +3,7 @@
 2. [My topic subtitle](#head-2)
 2. [My topic subtitle](#head-3)
 
-# WeChat for Android User Manual
+# A Beginner's Guide to WeChat
 
 ![](https://github.com/vickyyu588/solid-enigma/blob/main/wiki-images/wechat.png)
 
